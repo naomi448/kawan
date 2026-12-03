@@ -12,7 +12,7 @@ engine — Paradigm's prediction-market AMM — running on Solana **devnet**.
 
 ## Live demo
 
-- App: *(Vercel URL — see submission)*
+- App: https://kawan-ecru.vercel.app
 - Network: Solana devnet · Collateral: mock USDC (mUSDC, play money)
 - Every visitor automatically gets a funded in-browser burner wallet
   (1,000 mUSDC from the pm-AMM faucet). Keys live in `localStorage` — devnet only,
