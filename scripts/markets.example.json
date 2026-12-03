@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Will SOL close 2026 above $200?",
+    "durationSecs": 518400,
+    "initialPriceBps": 3400,
+    "depositUsdc": 60,
+    "marketId": 101307082340471,
+    "marketPda": "D9qgxDyWuyKzQKTSGQvio8RgZMk6FqtnWFHazwJbHTDU",
+    "signature": "5AwPdwTa3hamcXqLGhJfZ3WTVdF5PY7xwTnirmmZ7US1mF2mXbuiczELkp7gumAddm2utYazpqmTeLbQmWFvn8WT",
+    "authority": "FJDL1Pzi8ZrxQzz8foSrm5ZLuCvtzWUAr43seb1d3F7G",
+    "demoTrade": "usdcToNo"
+  },
+  {
+    "name": "Will BTC close 2026 above $100k?",
+    "durationSecs": 518400,
+    "initialPriceBps": 6100,
+    "depositUsdc": 60,
+    "marketId": 128621805970772,
+    "marketPda": "9RUJikrwiAZeZWB5Ux8BdCnzqzET5HjKrPpei2GxjUD6",
+    "signature": "48yLMRJmGeMc3Cas34ezxK2tb5mNqgKrTygZuZUvUu8ie6nnEX8athAZCq8PStE4PZBuUsDt5d4jz6BLvyiMoqpB",
+    "authority": "FJDL1Pzi8ZrxQzz8foSrm5ZLuCvtzWUAr43seb1d3F7G",
+    "demoTrade": "usdcToYes"
+  },
+  {
+    "name": "Will Starship fly again before Christmas?",
+    "durationSecs": 259200,
+    "initialPriceBps": 6800,
+    "depositUsdc": 50,
+    "marketId": 53514560916321,
+    "marketPda": "F6HtSxFLe4snb6DxB152uqnoSd1zg3q1bzZYnpncUn2f",
+    "signature": "2MrZiwMLd8Qg8k7ee1zJjtGXDr1mMbz4zoU8M6tCq1aeUDQux8SNnPRny6UiGtLBv6uA9iio51scdswKJoCAit9q",
+    "authority": "FJDL1Pzi8ZrxQzz8foSrm5ZLuCvtzWUAr43seb1d3F7G",
+    "demoTrade": "usdcToNo"
+  },
+  {
+    "name": "Will it rain in Jakarta tomorrow?",
+    "durationSecs": 86400,
+    "initialPriceBps": 4500,
+    "depositUsdc": 40,
+    "marketId": 215479326553268,
+    "marketPda": "3qSU2FNKUBy3CvLd7vkg4Fmx9yhsZautaVqR54Fgym2R",
+    "signature": "4CpVs94xUP2ciUDVpQ51bKjx1DkGDAH3xNzNnxfQ86FiDz9xeTZZZr5iJqA3BhAZDN3Xe2C8KyPb28LnxvdNwDdm",
+    "authority": "FJDL1Pzi8ZrxQzz8foSrm5ZLuCvtzWUAr43seb1d3F7G",
+    "demoTrade": "usdcToYes"
+  },
+  {
+    "name": "Will ETH outperform SOL this week?",
+    "durationSecs": 345600,
+    "initialPriceBps": 4800,
+    "depositUsdc": 50,
+    "marketId": 93417329273772,
+    "marketPda": "9p8nDpDHHXRxhtspTXerUfJVEXRLxaKvJ2CM7s2hwBNc",
+    "signature": "5wVs62DdB64s6A5RJZp26fb6fBhA3HiPm5ZSiVEXPM3i369SmtKNurtv92C6zadhVJ2xmFWRHbcKDcgeSZDGLyvw",
+    "authority": "FJDL1Pzi8ZrxQzz8foSrm5ZLuCvtzWUAr43seb1d3F7G",
+    "demoTrade": "usdcToYes"
+  },
+  {
+    "name": "Will SOL end 2026 above $200?",
+    "durationSecs": 2592000,
+    "initialPriceBps": 3400,
+    "depositUsdc": 60,
+    "marketId": 150805981604723,
+    "marketPda": "DKyuMfHeHKBhwTYo1BphEyhSP88ygTwxSSYUH1ibSfmU",
+    "signature": "5fJZPeC3vv1uijKBSonK5DxHAL1Ysx1KWBkG6WDboev9zU7o8ojxMDjarGd7PxytUz4a1uUosPq365931dAfx2Ug",
+    "authority": "FJDL1Pzi8ZrxQzz8foSrm5ZLuCvtzWUAr43seb1d3F7G",
+    "demoTrade": "usdcToNo"
+  },
+  {
+    "name": "Will BTC end 2026 above $100k?",
+    "durationSecs": 2592000,
+    "initialPriceBps": 6100,
+    "depositUsdc": 60,
+    "marketId": 132438396360024,
+    "marketPda": "4RQvYtuVjU267xn13EeaA9aQ1dfnWbqahuvgFCTDP81k",
+    "signature": "3Y1PFnLpY8WosLdVqf5BLJBXGWcGoVTwQrSGqCzmu1bcTmruqvLYMr7ughWLFJ4zBKZHCfKJNMSdwLdZXvTw9A8L",
+    "authority": "FJDL1Pzi8ZrxQzz8foSrm5ZLuCvtzWUAr43seb1d3F7G",
+    "demoTrade": "usdcToYes"
+  },
+  {
+    "name": "Will Starship fly again before New Year?",
+    "durationSecs": 2332800,
+    "initialPriceBps": 7200,
+    "depositUsdc": 50,
+    "marketId": 183810083777576,
+    "marketPda": "3A53u2kas55nRh5w7j2kWf82GTt14fGe9BRexKM1Ad2F",
+    "signature": "3j5JtpuSYNxGtgCQA6xqCCxZ2Z1QPtzxVxGJcLLYzvfXGUx7pdXfDvoVhStgLVxxAwPh8JWm9TT2LvkmtR9v3qKP",
+    "authority": "FJDL1Pzi8ZrxQzz8foSrm5ZLuCvtzWUAr43seb1d3F7G",
+    "demoTrade": "usdcToYes"
+  },
+  {
+    "name": "Will ETH outperform SOL in December?",
+    "durationSecs": 2332800,
+    "initialPriceBps": 4600,
+    "depositUsdc": 50,
+    "marketId": 50789470788974,
+    "marketPda": "CutW7dwJGCWq2XVtXWA8upr1xVT4pjr1K4kzUo919cCX",
+    "signature": "4YdsxWYoaHgWxREqSwBBzTt8DyS25tpWn5yVapPUCSfa7A1HDUeJ3XcYKUqLEZRJgaPPwueBd3U8xtNeV6JwCqL8",
+    "authority": "FJDL1Pzi8ZrxQzz8foSrm5ZLuCvtzWUAr43seb1d3F7G",
+    "demoTrade": "usdcToYes"
+  },
+  {
+    "name": "Will Jakarta see rain on New Year's Eve?",
+    "durationSecs": 2419200,
+    "initialPriceBps": 5500,
+    "depositUsdc": 40,
+    "marketId": 168393016267333,
+    "marketPda": "BNQ5HmGELpDkSUa1dnuhEk6Q53x7XRpSLqMNHeFDF7uG",
+    "signature": "2vAvNFyNHMQUt1pcNBvg669bWnuBbRHsBVLymdbPy7Pm2FKjnb6wVQP3kKLLjacach9bxykNEdJJ4vpEjtArVSCo",
+    "authority": "FJDL1Pzi8ZrxQzz8foSrm5ZLuCvtzWUAr43seb1d3F7G",
+    "demoTrade": "usdcToNo"
+  }
+]

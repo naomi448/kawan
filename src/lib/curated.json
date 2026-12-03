@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Will SOL end 2026 above $200?",
+    "marketPda": "DKyuMfHeHKBhwTYo1BphEyhSP88ygTwxSSYUH1ibSfmU",
+    "marketId": 150805981604723
+  },
+  {
+    "name": "Will BTC end 2026 above $100k?",
+    "marketPda": "4RQvYtuVjU267xn13EeaA9aQ1dfnWbqahuvgFCTDP81k",
+    "marketId": 132438396360024
+  },
+  {
+    "name": "Will Starship fly again before New Year?",
+    "marketPda": "3A53u2kas55nRh5w7j2kWf82GTt14fGe9BRexKM1Ad2F",
+    "marketId": 183810083777576
+  },
+  {
+    "name": "Will ETH outperform SOL in December?",
+    "marketPda": "CutW7dwJGCWq2XVtXWA8upr1xVT4pjr1K4kzUo919cCX",
+    "marketId": 50789470788974
+  },
+  {
+    "name": "Will Jakarta see rain on New Year's Eve?",
+    "marketPda": "BNQ5HmGELpDkSUa1dnuhEk6Q53x7XRpSLqMNHeFDF7uG",
+    "marketId": 168393016267333
+  }
+]

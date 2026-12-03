@@ -1,0 +1,7 @@
+node_modules
+dist
+.env*
+*.log
+scripts/devnet-wallet.json
+scripts/markets.json.tmp
+.DS_Store
